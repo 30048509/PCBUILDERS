@@ -1,35 +1,56 @@
 /* Custom CSS*/
 
 html, body  {
-    background-color: aquamarine;
+    background-color: #D2F114;
 }
 .navbar-custom {
-    background-color: aquamarine;
+    background-color: #6902C3;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: white;
+    color: #190617;
+    position: sticky;
 }
 
 
 /* Hero Image */
-.hero-image h1{
+.hero-image {
     background-image:
-  linear-gradient(rgb(0 0 255 / 0.5), rgb(255 255 0 / 0.5)),
-  url("../images/bouncy-castle-hero.png");
-  height: 50vh;
+   linear-gradient(rgb(105 2 195 / 0.3), rgb(210 241 20 / 0.3)),
+  url("../images/pc-hero.jpg");
+  height: 80vh;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
   text-transform: uppercase;
+  
 }
 
-
-.container.custom-spacing {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
+.hero-text{
+    font-size: small;
 
 }
 
-.card-img-loc {
-    height: 250px;
-    object-fit: cover;
-}
+#testimonials { 
+    padding: 60px 0;              /* Adds space above and below the section */ 
+    background-color: #f8f9fa;    /* Light grey background */ 
+} 
+
+
+.card { 
+    border: none;            /* removes the default Bootstrap border */ 
+    border-radius: 10px;     /* adds rounded corners for a softer look */ 
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* adds a subtle shadow for depth */ 
+     
+} 
+ 
+/* Style for the card body */ 
+.card-body { 
+  text-align: center;      /* centers text inside the card */ 
+  background: #747575;     /* sets a grey background */ 
+  color: white;             /* makes text white for contrast */ 
+} 
+ 
+/* Style for the card image */ 
+.card-img-loc { 
+  height: 250px;           /* fixes image height for consistency */ 
+  object-fit: cover;       /* crops image to fit nicely without distortion */ 
+} 
