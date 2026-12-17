@@ -1,0 +1,35 @@
+/* Custom CSS*/
+
+html, body  {
+    background-color: aquamarine;
+}
+.navbar-custom {
+    background-color: aquamarine;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+
+/* Hero Image */
+.hero-image h1{
+    background-image:
+  linear-gradient(rgb(0 0 255 / 0.5), rgb(255 255 0 / 0.5)),
+  url("../images/bouncy-castle-hero.png");
+  height: 50vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-transform: uppercase;
+}
+
+
+.container.custom-spacing {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+
+}
+
+.card-img-loc {
+    height: 250px;
+    object-fit: cover;
+}
